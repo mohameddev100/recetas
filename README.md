@@ -1,1 +1,1 @@
-# recetas
+# odin-recipes
